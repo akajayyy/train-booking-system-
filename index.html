@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Booking Portal</title>
+
+    <!-- HTML to PDF library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header Section -->
+        <header class="header">
+            <!-- Yaha logo add kiya hai -->
+            <img src="trainlogo.png" alt="Train Booking Portal Logo" class="logo">
+            <h1>Train Booking Portal</h1>
+            <p class="subtitle">Simple Online Railway Ticket Booking System</p>
+        </header>
+
+        <!-- Booking Form -->
+        <section class="form-section">
+            <h2>Passenger Details</h2>
+
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group two-col">
+                    <div>
+                        <label for="name">Passenger Name</label>
+                        <input type="text" id="name" placeholder="Enter passenger name" required>
+                    </div>
+                    <div>
+                        <label for="age">Age</label>
+                        <input type="number" id="age" placeholder="Enter age" min="1" required>
+                    </div>
+                </div>
+
+                <div class="form-group two-col">
+                    <div>
+                        <label for="from">From Station</label>
+                        <select id="from" required>
+                            <option value="">Select station</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Mumbai">Mumbai</option>
+                            <option value="Patna">Patna</option>
+                            <option value="Kolkata">Kolkata</option>
+                            <option value="Bangalore">Bangalore</option>
+                            <option value="Chennai">Chennai</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Jaipur">Jaipur</option>
+                            <option value="Lucknow">Lucknow</option>
+                            <option value="Pune">Pune</option>
+                            <option value="Indore">Indore</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="to">To Station</label>
+                        <select id="to" required>
+                            <option value="">Select station</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Mumbai">Mumbai</option>
+                            <option value="Patna">Patna</option>
+                            <option value="Kolkata">Kolkata</option>
+                            <option value="Bangalore">Bangalore</option>
+                            <option value="Chennai">Chennai</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Jaipur">Jaipur</option>
+                            <option value="Lucknow">Lucknow</option>
+                            <option value="Pune">Pune</option>
+                            <option value="Indore">Indore</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group two-col">
+                    <div>
+                        <label for="date">Travel Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div>
+                        <label for="class">Class</label>
+                        <select id="class" required>
+                            <option value="">Select class</option>
+                            <option value="First AC">First AC</option>
+                            <option value="Second AC">Second AC</option>
+                            <option value="Third AC">Third AC</option>
+                            <option value="Sleeper">Sleeper</option>
+                            <option value="Second Sitting">Second Sitting</option>
+                            <option value="General">General</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="train">Train Name / No.</label>
+                    <input type="text" id="train" placeholder="e.g. 12345 – Rajdhani Express" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Book Ticket</button>
+            </form>
+        </section>
+
+        <!-- Ticket Section -->
+        <section class="ticket" id="ticket">
+            <h3>E-Ticket</h3>
+            <div class="ticket-details" id="ticketDetails">
+                <!-- JS se data aayega -->
+            </div>
+
+            <button id="downloadBtn" class="btn-secondary" onclick="downloadTicket()">
+                Download Ticket (PDF)
+            </button>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2025 Train Booking Portal | Mini Web Development Project</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
